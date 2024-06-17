@@ -17,3 +17,9 @@ A continuación encontrara los pasos necesarios para importar la aplicación en 
 La arquitectura de la aplicación utiliza el patrón Modelo-Vista-Controlador (MVC) con el cual, por medio de capas, se separan las diferentes funcionalidades a realizar. Se evidencia por colores las diferentes capas utilizadas y se muestra el uso del navegador Web donde el usuario interactuará y también la base de datos donde se guardara la información para consultar y actualizar posteriormente:
 
 ![Arquitectura_as_is](https://github.com/nelsonortfan/modernizacion_SW_2024/assets/98657762/b1a387e2-838f-48ae-9870-fd084479c6c3)
+
+**4. Video Presentación de la aplicación**
+
+En la siguiente url, esta el video donde se muestra la aplicación legado ejecutándose en tiempo real y realizándose las diferentes consultas sobre la base de datos:
+
+https://youtu.be/vAIyn1cNQtI
